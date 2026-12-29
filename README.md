@@ -6,6 +6,10 @@ Founder at [Zellanda](https://zellanda.com) · B2B SaaS, AI-powered tools and da
 
 ## Selected work
 
+**[Papyric](https://github.com/ugurlutaha07/papyric)** — Where thoughts become pages.
+
+<img src="https://github.com/ugurlutaha07/papyric/raw/main/img/kapak.png" alt="Papyric project preview" width="420">
+
 **[Kürsü](https://github.com/ugurlutaha07/kursu)** — Explore educational YouTube videos: lessons, documentaries and how-tos across desktop, mobile and the browser.
 
 <img src="https://github.com/ugurlutaha07/kursu/raw/main/docs/tanitim-en.webp" alt="Kürsü project preview" width="420">
@@ -13,10 +17,6 @@ Founder at [Zellanda](https://zellanda.com) · B2B SaaS, AI-powered tools and da
 **[Şahin Downloader](https://github.com/ugurlutaha07/sahin-downloader)** — Download video, audio and images, convert formats and edit tags on Windows, macOS and Linux.
 
 **[Eat App](https://github.com/ugurlutaha07/eat-app)** — Family meal selection with Turkish recipes, voting, weekly menus and shopping lists.
-
-**[Papyric](https://github.com/ugurlutaha07/papyric)** — Where thoughts become pages.
-
-<img src="https://github.com/ugurlutaha07/papyric/raw/main/img/kapak.png" alt="Papyric project preview" width="420">
 
 ## Technologies
 
