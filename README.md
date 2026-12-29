@@ -8,7 +8,7 @@ Founder at [Zellanda](https://zellanda.com) · B2B SaaS, AI-powered tools and da
 
 **[Kürsü](https://github.com/ugurlutaha07/kursu)** — Explore educational YouTube videos: lessons, documentaries and how-tos across desktop, mobile and the browser.
 
-<img src="https://github.com/ugurlutaha07/kursu/raw/main/docs/tanitim-tr.webp" alt="Kürsü project preview" width="420">
+<img src="https://github.com/ugurlutaha07/kursu/raw/main/docs/tanitim-en.webp" alt="Kürsü project preview" width="420">
 
 **[Şahin Downloader](https://github.com/ugurlutaha07/sahin-downloader)** — Download video, audio and images, convert formats and edit tags on Windows, macOS and Linux.
 
