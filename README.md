@@ -18,6 +18,10 @@ Founder at [Zellanda](https://zellanda.com) · B2B SaaS, AI-powered tools and da
 
 **[Eat App](https://github.com/ugurlutaha07/eat-app)** — Family meal selection with Turkish recipes, voting, weekly menus and shopping lists.
 
+**[Bay Tilki](https://www.youtube.com/@TilvikoTR)** [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=flat&logo=youtube&logoColor=white)](https://www.youtube.com/@TilvikoTR)
+
+<img width="420" alt="Bay Tilki YouTube channel preview" src="https://github.com/user-attachments/assets/43425dcf-ce13-4f87-a42f-cab74f55fa43" />
+
 ## Technologies
 
 ![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
