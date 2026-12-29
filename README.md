@@ -1,6 +1,4 @@
-# Taha Uğurlu
-
-**Building tools for learning, creativity and everyday life.**
+![Taha Uğurlu — Building tools for learning, creativity and everyday life.](./profile-banner.svg)
 
 Founder at [Zellanda](https://zellanda.com) · B2B SaaS, AI-powered tools and data-driven digital experiences.
 
@@ -17,6 +15,8 @@ Founder at [Zellanda](https://zellanda.com) · B2B SaaS, AI-powered tools and da
 **[Eat App](https://github.com/ugurlutaha07/eat-app)** — Family meal selection with Turkish recipes, voting, weekly menus and shopping lists.
 
 **[Papyric](https://github.com/ugurlutaha07/papyric)** — Where thoughts become pages.
+
+<img src="https://github.com/ugurlutaha07/papyric/raw/main/img/kapak.png" alt="Papyric project preview" width="420">
 
 ## Technologies
 
