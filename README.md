@@ -6,21 +6,16 @@ Founder at [Zellanda](https://zellanda.com) · B2B SaaS, AI-powered tools and da
 
 ## Selected work
 
-**[Papyric](https://github.com/ugurlutaha07/papyric)** — Where thoughts become pages.
+|  |  |
+| --- | --- |
+| [<img src="https://github.com/ugurlutaha07/papyric/raw/main/img/kapak.png" alt="Papyric project preview" width="400">](https://github.com/ugurlutaha07/papyric)<br>**[Papyric](https://github.com/ugurlutaha07/papyric)**<br>Where thoughts become pages. | [<img src="https://github.com/ugurlutaha07/kursu/raw/main/docs/tanitim-en.webp" alt="Kürsü project preview" width="400">](https://github.com/ugurlutaha07/kursu)<br>**[Kürsü](https://github.com/ugurlutaha07/kursu)**<br>Explore educational YouTube videos: lessons, documentaries and how-tos across desktop, mobile and the browser. |
+| [<img src="https://github.com/ugurlutaha07/sahin-downloader/raw/main/docs/screenshots/indirme.png" alt="Şahin Downloader project preview" width="400">](https://github.com/ugurlutaha07/sahin-downloader)<br>**[Şahin Downloader](https://github.com/ugurlutaha07/sahin-downloader)**<br>Download video, audio and images, convert formats and edit tags on Windows, macOS and Linux. | [<img src="https://github.com/ugurlutaha07/eat-app/raw/main/gorseller/ekranlar-1.jpg" alt="Eat App project preview" width="400">](https://github.com/ugurlutaha07/eat-app)<br>**[Eat App](https://github.com/ugurlutaha07/eat-app)**<br>Family meal selection with Turkish recipes, voting, weekly menus and shopping lists. |
 
-<img src="https://github.com/ugurlutaha07/papyric/raw/main/img/kapak.png" alt="Papyric project preview" width="420">
+## On YouTube
 
-**[Kürsü](https://github.com/ugurlutaha07/kursu)** — Explore educational YouTube videos: lessons, documentaries and how-tos across desktop, mobile and the browser.
+<a href="https://www.youtube.com/@TilvikoTR"><img src="https://github.com/user-attachments/assets/43425dcf-ce13-4f87-a42f-cab74f55fa43" alt="Bay Tilki YouTube channel preview" width="420"></a>
 
-<img src="https://github.com/ugurlutaha07/kursu/raw/main/docs/tanitim-en.webp" alt="Kürsü project preview" width="420">
-
-**[Şahin Downloader](https://github.com/ugurlutaha07/sahin-downloader)** — Download video, audio and images, convert formats and edit tags on Windows, macOS and Linux.
-
-**[Eat App](https://github.com/ugurlutaha07/eat-app)** — Family meal selection with Turkish recipes, voting, weekly menus and shopping lists.
-
-**[Bay Tilki](https://www.youtube.com/@TilvikoTR)** [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=flat&logo=youtube&logoColor=white)](https://www.youtube.com/@TilvikoTR)
-
-<img width="420" alt="Bay Tilki YouTube channel preview" src="https://github.com/user-attachments/assets/43425dcf-ce13-4f87-a42f-cab74f55fa43" />
+**[Bay Tilki](https://www.youtube.com/@TilvikoTR)** · YouTube
 
 ## Technologies
 
