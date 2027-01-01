@@ -6,6 +6,8 @@ Founder at [Zellanda](https://zellanda.com) · B2B SaaS, AI-powered tools and da
 
 ## Selected work
 
+[<img src="https://github.com/ugurlutaha07/chess-battle/raw/main/docs/lobby.jpg" alt="Chess Battle project preview" width="820">](https://github.com/ugurlutaha07/chess-battle)<br>**[Chess Battle](https://github.com/ugurlutaha07/chess-battle)** · [Play in the browser](https://ugurlutaha07.github.io/chess-battle/play/)<br>Chess where the pieces are alive: every capture is a 3D duel. Online, against the computer, or on a TV with two phones, on macOS, Windows, Linux, Android TV and mobile.
+
 |  |  |
 | --- | --- |
 | [<img src="https://github.com/ugurlutaha07/papyric/raw/main/img/kapak.png" alt="Papyric project preview" width="400">](https://github.com/ugurlutaha07/papyric)<br>**[Papyric](https://github.com/ugurlutaha07/papyric)**<br>Where thoughts become pages. | [<img src="https://github.com/ugurlutaha07/kursu/raw/main/docs/tanitim-en.webp" alt="Kürsü project preview" width="400">](https://github.com/ugurlutaha07/kursu)<br>**[Kürsü](https://github.com/ugurlutaha07/kursu)**<br>Explore educational YouTube videos: lessons, documentaries and how-tos across desktop, mobile and the browser. |
